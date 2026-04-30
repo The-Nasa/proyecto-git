@@ -36,4 +36,9 @@ public class ProductoController {
         service.eliminar(nombre);
         return "Producto eliminado: ";
     }
+
+    @GetMapping("/total")
+    public int total() {   
+        return service.total();
+    }
 }

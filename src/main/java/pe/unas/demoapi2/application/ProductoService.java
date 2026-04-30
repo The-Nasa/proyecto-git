@@ -11,6 +11,8 @@ public class ProductoService {
     public ProductoService(){
         productos.add("Laptop");
         productos.add("Smartphone");
+        productos.add("Tablet");
+        productos.add("Monitor");
     }
     public List<String> listar() {
         return productos;
@@ -20,5 +22,9 @@ public class ProductoService {
     }
     public void eliminar(String nombre) {
         productos.remove(nombre);
+    }
+
+    public int total() {
+        return productos.size();
     }
 }
